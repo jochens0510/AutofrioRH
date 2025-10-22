@@ -1,4 +1,8 @@
-# Contenido de tu requirements.txt
 streamlit
-... (otras dependencias como pandas, numpy, etc.)
-bcrypt
+sqlite3
+pandas
+datetime
+Path
+bcrypt 
+os 
+io 
